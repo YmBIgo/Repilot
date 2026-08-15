@@ -1,3 +1,5 @@
+
+
 # repilot README
 
 ![repilot logo](https://repilot.s3.us-west-1.amazonaws.com/repilotLogo.png)
@@ -32,7 +34,7 @@ Sometime human is better, but for most case equal. When This agent using "gopls 
 
 2. AI would suggest 1〜5 candidates which AI thought is relavent to purpose, and you can input 0〜4 index to search deeper of the code base.
 
-3. not only search deeper, you can `ask AI to search again` by 5, `show history` by 6, `get summary report` by 7, `get file that AI is reading` by 8.
+3. not only search deeper, you can `ask AI to search again` by 5, `show history` by 6, `get summary report` by 7, `get file that AI is reading` by 8, `generate mermaid diagram` by 9, and `find suspicious bugs` by 10.
 
 4. continue 2, 3 process until you think it is good.
 
